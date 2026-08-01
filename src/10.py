@@ -60,10 +60,3 @@ while True:
     if purse == 0:
         print("you'er broke, you can't play")
         sys.exit()
-
-
-
-
-
-        
-

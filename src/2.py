@@ -1,37 +1,32 @@
-# import datetime
-# import random
-
-# def getBirthdays(number0fBirthdays):
-#     birthdays = []
-#     for i in range(numberOfBirthdays):
-# # The year is unimportant for our simulation,
-# # birthdays have the same year.
-#         startOfYear = datetime.date(2001, 1, 1)
-# # Get a random day into the year:
-#         randomNumberOfDays = datetime.timedelta(random.randint(0,364))
-#         birthday = startOfYear + randomNumberOfDays
-#         birthdays.append(birthday)
-#     return birthdays
-# def getMatch(birthdays)
-#     """Returns the date object of a birthday that occurs more than once
-#     in the birthdays list."""
-#     if len(birthdays) == len(set(birthdays)):
-#         return None # All birthdays are unique, so return None.
-#     # Compare each birthday to every other birthday:
-#     for a, birthdayA in enumerate(birthdays):
-#         for b, birthdayB in enumerate(birthdays[a + 1 :]):
-#             if birthdayA == birthdayB:
-#                 return birthdayA
-# MONTHS = ('Jan','Feb','Mar','Apr','May','jun','July',
-#           'Aug', 'Sep','Oct','Now','Dec')
-# while True:
-#     print('How many birthdays shall I generate?(Max 100)')
-#     response = input('> ')
-#     if response.isdecimal() and (0 < int(response))
-#         numBDays = int(response)
-#         break
-
-import sys
+import datetime
 import random
-import time
-import bext
+
+def getBirthdays(number0fBirthdays):
+    birthdays = []
+    for i in range(number0fBirthdays):
+# The year is unimportant for our simulation,
+# birthdays have the same year.
+        startOfYear = datetime.date(2001, 1, 1)
+# Get a random day into the year:
+        randomNumberOfDays = datetime.timedelta(random.randint(0,364))
+        birthday = startOfYear + randomNumberOfDays
+        birthdays.append(birthday)
+    return birthdays
+def getMatch(birthdays):
+    """Returns the date object of a birthday that occurs more than once
+    in the birthdays list."""
+    if len(birthdays) == len(set(birthdays)):
+        return None # All birthdays are unique, so return None.
+    # Compare each birthday to every other birthday:
+    for a, birthdayA in enumerate(birthdays):
+        for b, birthdayB in enumerate(birthdays[a + 1 :]):
+            if birthdayA == birthdayB:
+                return birthdayA
+MONTHS = ('Jan','Feb','Mar','Apr','May','jun','July',
+          'Aug', 'Sep','Oct','Now','Dec')
+while True:
+    print('How many birthdays shall I generate?(Max 100)')
+    response = input('> ')
+    if response.isdecimal() and (0 < int(response)):
+        numBDays = int(response)
+        break

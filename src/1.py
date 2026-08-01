@@ -4,19 +4,6 @@ max_numguesses = 10
 
 
 def main():
-    print('''Bagels, a deductive logic game.
-By Al Sweigart al@inventwithpython.com
-I am thinking of a {}-digit number with no repeated digits.
-Try to guess what it is. Here are some clues:
-When I say:pico
-That means:One digit is correct but in the wrong position.
-When I say:Fermi
-That means: One digit is correct and in the right position.
-When I say:Bagels
-That means:No digit is correct.
-For example, if the secret number was 248 and your guess was 843, the
-clues would be Fermi Pico.'''.format(num_digits) )
-
     while True:
         secretnum = getsecretnum()
         print('i have thought  a number')
@@ -38,7 +25,7 @@ clues would be Fermi Pico.'''.format(num_digits) )
                 break
             if numguesses > max_numguesses:
                 print("you ran out of guesses")
-                print('the number was {}.format(seretnum)')
+                print('the number was {}'.format(secretnum))
         print('do you wanna play again? (yes/no)')
         if not input('').lower().startswith('y'):
             break
@@ -54,8 +41,8 @@ def getsecretnum():
 
 
 def getclues(guess, secretnum):
-    if guess == secretNum:
-        return 'youh got it'
+    if guess == secretnum:
+        return 'you got it'
     # check if they r equal
 
     # loop throuhj guess
