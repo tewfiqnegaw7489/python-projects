@@ -1,17 +1,17 @@
 SYMBOLS = ('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
-# message = input('> ').upper()
-# response = input('> ')
-# key = (len(SYMBOLS)) - 1
-# key = int(response)
+message = input('> ').upper()
+response = input('> ')
+key = (len(SYMBOLS)) - 1
+key = int(response)
 
-# encripted = ''
-# for symbol in message:
-#     if symbol in SYMBOLS:
-#         num =  SYMBOLS.find(symbol)
-#         num = num + key
-#         if num >= len(SYMBOLS):
-#             num = num - len (SYMBOLS)
-#         encripted = encripted + SYMBOLS[num]
+encripted = ''
+for symbol in message:
+    if symbol in SYMBOLS:
+        num =  SYMBOLS.find(symbol)
+        num = num + key
+        if num >= len(SYMBOLS):
+            num = num - len (SYMBOLS)
+        encripted = encripted + SYMBOLS[num]
 # print(encripted)        
 print('enter the message to decript')
 message = input('> ').upper()
