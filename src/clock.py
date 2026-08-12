@@ -22,9 +22,9 @@ try:
         print(hmiddlerow + '  *  ' + mmiddlerow + '  *  ' + smiddlerow)
         print(hbottomrow + '  *  ' + mbottomrow + '  *  ' + sbottomrow)
         print()
-        # while True:
-        #     time.sleep(0.01)
-        #     if time.localtime().tm_sec != currenttime.tm_sec:
-        #         break
+        while True:
+            time.sleep(0.01)
+            if time.localtime().tm_sec != currenttime.tm_sec:
+                break
 except KeyboardInterrupt:
     sys.exit()
